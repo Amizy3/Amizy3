@@ -1,0 +1,6 @@
+{
+  "name": "Home Budget — Expense Tracker",
+  "description": "Track daily expenses and income, see what you save every month. Works offline, data stays on your device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
